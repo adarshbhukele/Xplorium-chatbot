@@ -7,6 +7,7 @@ import Feed from './Feed';
 import Profile from './Profile';
 import Bookmarks from './Bookmarks';
 import CreatePost from './CreatePost';
+import Chatbot from './Chatbot';
 
 const Body = () => {
     const appRouter = createBrowserRouter([
@@ -21,10 +22,14 @@ const Body = () => {
                     path: "/bookmarks",
                     element: <Bookmarks />
                 },
+                 {
+                    path: "/chatbot",
+                    element: <Chatbot />
+                },
                 {
                     path: "profile/:id",
                     element: <Profile />
-                },{
+                }, {
                     path: "/post",
                     element: <CreatePost />
                 }

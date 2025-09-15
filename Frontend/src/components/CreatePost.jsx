@@ -109,17 +109,18 @@ const CreatePost = () => {
   };
 
   return (
-    <div className="w-full">
+    <div className="w-[50%] ">
       {isCreatingPost ? (
         <div className="p-6 border-b border-gray-300 bg-white rounded-2xl shadow-lg max-w-2xl mx-auto mt-4">
           {/* Back button */}
           <div className="flex items-center mb-4">
-            <button
-              onClick={() => dispatch(setIsCreatingPost(false))}
+            <Link
+              to="/"
+              // onClick={() => dispatch(setIsCreatingPost(false))}
               className="flex items-center text-gray-600 hover:text-blue-600 font-medium transition"
             >
               <IoArrowBack size={22} className="mr-1" /> Back
-            </button>
+            </Link>
           </div>
 
           {/* Input field */}
@@ -145,12 +146,13 @@ const CreatePost = () => {
                 <label htmlFor="imageUpload" className="cursor-pointer text-blue-500 hover:text-blue-700">
                   <CiImageOn size="26px" />
                 </label>
-                <button
+                <Link
                   onClick={submitHandler}
+                  to="/"
                   className="bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 px-6 py-2 text-white rounded-full font-semibold shadow hover:from-blue-600 hover:to-pink-600 transition-all"
                 >
                   Post
-                </button>
+                </Link>
               </div>
             </div>
           </div>
@@ -181,7 +183,8 @@ const CreatePost = () => {
           {/* For You and Following Tabs with better UI */}
        {/* For You and Following Tabs with better UI */}
 <div className="flex items-center justify-center gap-4 mb-4">
-  <button
+  <Link
+    to="/"
     onClick={() => dispatch(getIsActive(true))}
     className={`px-6 py-2 rounded-full font-semibold transition-all duration-200 shadow ${
       isActive
@@ -190,7 +193,7 @@ const CreatePost = () => {
     }`}
   >
     For You
-  </button>
+  </Link>
   <button
     onClick={() => dispatch(getIsActive(false))}
     className={`px-6 py-2 rounded-full  font-semibold transition-all duration-200 shadow ${

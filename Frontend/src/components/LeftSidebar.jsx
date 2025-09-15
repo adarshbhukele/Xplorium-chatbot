@@ -81,7 +81,7 @@
             </Link>
 
             <Link
-              to="/bookmarks"
+              to="/chatbot"
               className="flex items-center px-5 py-3  rounded-2xl bg-white shadow-md border border-gray-100 hover:bg-voilet-50 hover:shadow-lg transition-all duration-200 cursor-pointer"
             >
               <img src="../chatbot.png" size="10px" className="text-[#FF0069] h-6" />
